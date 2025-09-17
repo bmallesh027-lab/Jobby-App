@@ -1,0 +1,149 @@
+.job-details-list-item {
+  padding: 10px;
+  background-color: #272727;
+  border-radius: 15px;
+  outline: none;
+  margin-bottom: 20px;
+}
+
+@media all and (min-width: 768px) {
+  .job-details-list-item {
+    padding: 20px;
+  }
+}
+
+.job-link {
+  color: #ffffff;
+  font-family: 'Roboto';
+  text-decoration: none;
+}
+
+.job-title-container {
+  display: flex;
+  align-items: center;
+}
+
+.company-logo-job {
+  height: 40px;
+  width: 50px;
+}
+
+@media all and (min-width: 768px) {
+  .company-logo-job {
+    height: 60px;
+    width: 70px;
+  }
+}
+
+.job-title-card {
+  margin-left: 10px;
+}
+
+.job-title-heading {
+  font-size: 15px;
+  margin: 5px;
+}
+
+@media all and (min-width: 768px) {
+  .job-title-card {
+    margin-left: 20px;
+  }
+
+  .job-title-heading {
+    font-size: 20px;
+  }
+}
+.rating-card {
+  display: flex;
+  align-items: center;
+}
+
+.rating-star {
+  color: #fbbf24;
+  height: 20px;
+  width: 20px;
+}
+
+.job-rating {
+  margin: 5px;
+}
+
+.job-loaction-package-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.location-empType-card {
+  display: flex;
+}
+
+.location-card {
+  display: flex;
+  padding-right: 15px;
+}
+
+.empType-card {
+  display: flex;
+  align-items: center;
+}
+
+.location-descriotion {
+  font-size: 12px;
+}
+
+.job-type-descriotion {
+  font-size: 12px;
+}
+
+.empType-symbol {
+  height: 18px;
+  width: 18px;
+  margin-right: 5px;
+}
+
+.package-descriotion {
+  font-size: 12px;
+}
+
+@media all and (min-width: 768px) {
+  .package-descriotion {
+    font-size: 15px;
+  }
+  .location-descriotion {
+    font-size: 15px;
+  }
+
+  .job-type-descriotion {
+    font-size: 15px;
+  }
+
+  .empType-symbol {
+    height: 20px;
+    width: 20px;
+    margin-right: 5px;
+  }
+}
+
+.horzantal-line-job-details {
+  border: 1px solid #64748b;
+}
+
+.jobDescription-heading {
+  font-size: 15px;
+}
+
+.jobDescription {
+  font-size: 12px;
+  font-weight: 300;
+}
+
+@media all and (min-width: 768px) {
+  .jobDescription-heading {
+    font-size: 18px;
+  }
+
+  .jobDescription {
+    font-size: 14px;
+  }
+}
